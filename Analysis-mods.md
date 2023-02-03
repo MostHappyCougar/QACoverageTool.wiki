@@ -31,12 +31,14 @@ state-transition:
       - StepID
       
    #Transitions will be took from these fields
-   #You may mention here a several columns. Each unique combination of values from mentioned columns will be considered as one transition
+   #You may mention here a several columns. Each unique combination of values from mentioned columns 
+   #will be considered as one transition
    transitions:
       - Action
    
    #States will be took from these fields
-   #You may mention here a several columns. Each unique combination of values from mentioned columns will be considered as one state
+   #You may mention here a several columns. Each unique combination of values from mentioned columns 
+   #will be considered as one state
    states:
       - CountToPlace
       - CountToCancel
