@@ -328,7 +328,7 @@ can be considered based on.
 </HTML>
 
 * **TestCase** can be considered as instance that changes states or instance that transitions are taking place within
-* **StedID** can be considered as transitions sequence within **TestCase**
+* **StepID** can be considered as transitions sequence within **TestCase**
 * **Action** can be considered as transition
 * **CountToPlace** and **CounToCancel** can be considered as states within **TestCase**
 </details>
