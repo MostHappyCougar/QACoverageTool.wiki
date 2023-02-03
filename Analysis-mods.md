@@ -18,8 +18,11 @@ state-transition:
    input_sheet: test
    
    #States and transitions will be assigned to object based on these table columns.
-   #When values from objects columns is same for several states/transitions then these states/transitions will be related to this object
-   #You may mention here a several columns. So each unique compination of values of mentioned columns will be considered as one unique object
+   #When values from objects columns is same for several states/transitions then these states/transitions 
+   #will be related to this object
+   
+   #You may mention here a several columns. So each unique compination of values of mentioned columns 
+   #will be considered as one unique object
    objects:
       - TestCase
    
