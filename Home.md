@@ -10,6 +10,7 @@ This utility made to make easy coverage analysis process that should be performe
 This utility as per README.MD is applicable to `xlsx` documents that have a structure that make possible to perform any of implemented analysis mods. The structure and detail usage cases is specified in this Wiki
 # Architecture
 ## Modules Dependencies
-![вшфпкфь](https://user-images.githubusercontent.com/104580123/217195433-2474ff9a-1976-4fec-8418-3e7551cb1882.jpg)
+![вшфпкфь (1)](https://user-images.githubusercontent.com/104580123/217309743-cf057e1b-d7d3-47f9-85a1-52d010042071.jpg)
+
 
 
