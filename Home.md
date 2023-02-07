@@ -10,5 +10,6 @@ This utility made to make easy coverage analysis process that should be performe
 This utility as per README.MD is applicable to `xlsx` documents that have a structure that make possible to perform any of implemented analysis mods. The structure and detail usage cases is specified in this Wiki
 # Architecture
 ## Modules Dependencies
-![QACoverageTool Architecture (2)](https://user-images.githubusercontent.com/104580123/216965615-330e7135-68b2-47d9-8ae3-5285e3dcec49.jpg)
+![вшфпкфь](https://user-images.githubusercontent.com/104580123/217195433-2474ff9a-1976-4fec-8418-3e7551cb1882.jpg)
+
 
