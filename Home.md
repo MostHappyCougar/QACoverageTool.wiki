@@ -11,6 +11,8 @@ This utility as per README.MD is applicable to `xlsx` documents that have a stru
 # Architecture
 ## Modules Dependencies
 ![Dependency Graph](https://user-images.githubusercontent.com/104580123/219300793-85d4ca2f-5749-4739-94d2-1121d985a550.jpg)
+[Dependency Graph.pdf](https://github.com/MostHappyCougar/QACoverageTool/files/10753384/Dependency.Graph.pdf)
+
 
 
 
