@@ -333,4 +333,173 @@ can be considered based on.
 * **CountToPlace** and **CounToCancel** can be considered as states within **TestCase**
 </details>
 
+# Parameters Traceability mod
+## Purposes
+This mod is applicable to check whether all required values combinations are covered or not. This approach may be applicable to check coverage of tests that follow *pairwise* or *n-wise* coverage criterias. The number of times a particular combination occurs will be reflected as number in cell across two or more values that presents in columns and index of result table. So the number `1` stamped in cell across values `index: IValue_1`, `column: CValue_2` of result table means that combination `IValue_1` + `CValue_2` appears only once in input table
+## Usage
+### Configuration
+There is an example of `traceability-matrix` mod config section:
+```yaml
+parameters-traceability:
+   #All generated files will be saved here.
+   output_directory: EXAMPLE
+   file_names: EX_TEST
+   #Table and sheet where data to analysis will be take from
+   input_directory: tables_to_analisys
+   input_table: TEST/1_2_1_TEST.xlsx
+   input_sheet: Cases
+
+   index:
+      - Sequencer
+      - Object
+
+   columns:
+      - Transitions
+      - States
+```
+## Required table structure
+There is no specific table structure required. Only one restriction is absence of merged cells
+
+<details><summary>Example</summary>
+
+### INPUT Table
+
+<HTML>
+<HEAD>
+	
+</HEAD>
+
+<BODY TEXT="#000000">
+<TABLE FRAME=VOID CELLSPACING=0 COLS=6 RULES=NONE BORDER=0>
+	<COLGROUP><COL WIDTH=56><COL WIDTH=77><COL WIDTH=59><COL WIDTH=78><COL WIDTH=59><COL WIDTH=85></COLGROUP>
+	<TBODY>
+		<TR>
+			<TD WIDTH=56 HEIGHT=17 ALIGN=LEFT>CaseID</TD>
+			<TD WIDTH=77 ALIGN=LEFT>Sequencer</TD>
+			<TD WIDTH=59 ALIGN=LEFT>Object</TD>
+			<TD WIDTH=78 ALIGN=LEFT>Transitions</TD>
+			<TD WIDTH=59 ALIGN=LEFT>States</TD>
+			<TD WIDTH=85 ALIGN=LEFT>ConfigName</TD>
+		</TR>
+		<TR>
+			<TD HEIGHT=17 ALIGN=RIGHT SDVAL="1" SDNUM="1049;">1</TD>
+			<TD ALIGN=LEFT>Multiple</TD>
+			<TD ALIGN=LEFT>Multiple</TD>
+			<TD ALIGN=LEFT>Multiple</TD>
+			<TD ALIGN=LEFT>Multiple</TD>
+			<TD ALIGN=LEFT>std_case_1</TD>
+		</TR>
+		<TR>
+			<TD HEIGHT=17 ALIGN=RIGHT SDVAL="2" SDNUM="1049;">2</TD>
+			<TD ALIGN=LEFT>Single</TD>
+			<TD ALIGN=LEFT>Single</TD>
+			<TD ALIGN=LEFT>Multiple</TD>
+			<TD ALIGN=LEFT>Single</TD>
+			<TD ALIGN=LEFT>std_case_2</TD>
+		</TR>
+		<TR>
+			<TD HEIGHT=17 ALIGN=RIGHT SDVAL="3" SDNUM="1049;">3</TD>
+			<TD ALIGN=LEFT>Single</TD>
+			<TD ALIGN=LEFT>Single</TD>
+			<TD ALIGN=LEFT>Single</TD>
+			<TD ALIGN=LEFT>Multiple</TD>
+			<TD ALIGN=LEFT>std_case_3</TD>
+		</TR>
+		<TR>
+			<TD HEIGHT=17 ALIGN=RIGHT SDVAL="4" SDNUM="1049;">4</TD>
+			<TD ALIGN=LEFT>Multiple</TD>
+			<TD ALIGN=LEFT>Single</TD>
+			<TD ALIGN=LEFT>Single</TD>
+			<TD ALIGN=LEFT>Single</TD>
+			<TD ALIGN=LEFT>std_case_4</TD>
+		</TR>
+		<TR>
+			<TD HEIGHT=17 ALIGN=RIGHT SDVAL="5" SDNUM="1049;">5</TD>
+			<TD ALIGN=LEFT>Single</TD>
+			<TD ALIGN=LEFT>Multiple</TD>
+			<TD ALIGN=LEFT>Single</TD>
+			<TD ALIGN=LEFT>Single</TD>
+			<TD ALIGN=LEFT>std_case_5</TD>
+		</TR>
+	</TBODY>
+</TABLE>
+</BODY>
+
+</HTML>
+
+### OUTPUT Table
+
+<HTML>
+<HEAD>
+	
+</HEAD>
+
+<BODY TEXT="#000000">
+<TABLE FRAME=VOID CELLSPACING=0 COLS=6 RULES=NONE BORDER=0>
+	<COLGROUP><COL WIDTH=77><COL WIDTH=78><COL WIDTH=59><COL WIDTH=49><COL WIDTH=59><COL WIDTH=49></COLGROUP>
+	<TBODY>
+		<TR>
+			<TD WIDTH=77 HEIGHT=17 ALIGN=LEFT><BR></TD>
+			<TD WIDTH=78 ALIGN=LEFT>Transitions</TD>
+			<TD WIDTH=59 ALIGN=LEFT>Multiple</TD>
+			<TD WIDTH=49 ALIGN=LEFT><BR></TD>
+			<TD WIDTH=59 ALIGN=LEFT>Single</TD>
+			<TD WIDTH=49 ALIGN=LEFT><BR></TD>
+		</TR>
+		<TR>
+			<TD HEIGHT=17 ALIGN=LEFT><BR></TD>
+			<TD ALIGN=LEFT>States</TD>
+			<TD ALIGN=LEFT>Multiple</TD>
+			<TD ALIGN=LEFT>Single</TD>
+			<TD ALIGN=LEFT>Multiple</TD>
+			<TD ALIGN=LEFT>Single</TD>
+		</TR>
+		<TR>
+			<TD HEIGHT=17 ALIGN=LEFT>Sequencer</TD>
+			<TD ALIGN=LEFT>Object</TD>
+			<TD ALIGN=LEFT><BR></TD>
+			<TD ALIGN=LEFT><BR></TD>
+			<TD ALIGN=LEFT><BR></TD>
+			<TD ALIGN=LEFT><BR></TD>
+		</TR>
+		<TR>
+			<TD HEIGHT=17 ALIGN=LEFT>Multiple</TD>
+			<TD ALIGN=LEFT>Multiple</TD>
+			<TD ALIGN=RIGHT SDVAL="1" SDNUM="1049;">1</TD>
+			<TD ALIGN=RIGHT SDVAL="0" SDNUM="1049;">0</TD>
+			<TD ALIGN=RIGHT SDVAL="0" SDNUM="1049;">0</TD>
+			<TD ALIGN=RIGHT SDVAL="0" SDNUM="1049;">0</TD>
+		</TR>
+		<TR>
+			<TD HEIGHT=17 ALIGN=LEFT><BR></TD>
+			<TD ALIGN=LEFT>Single</TD>
+			<TD ALIGN=RIGHT SDVAL="0" SDNUM="1049;">0</TD>
+			<TD ALIGN=RIGHT SDVAL="0" SDNUM="1049;">0</TD>
+			<TD ALIGN=RIGHT SDVAL="0" SDNUM="1049;">0</TD>
+			<TD ALIGN=RIGHT SDVAL="1" SDNUM="1049;">1</TD>
+		</TR>
+		<TR>
+			<TD HEIGHT=17 ALIGN=LEFT>Single</TD>
+			<TD ALIGN=LEFT>Multiple</TD>
+			<TD ALIGN=RIGHT SDVAL="0" SDNUM="1049;">0</TD>
+			<TD ALIGN=RIGHT SDVAL="0" SDNUM="1049;">0</TD>
+			<TD ALIGN=RIGHT SDVAL="0" SDNUM="1049;">0</TD>
+			<TD ALIGN=RIGHT SDVAL="1" SDNUM="1049;">1</TD>
+		</TR>
+		<TR>
+			<TD HEIGHT=17 ALIGN=LEFT><BR></TD>
+			<TD ALIGN=LEFT>Single</TD>
+			<TD ALIGN=RIGHT SDVAL="0" SDNUM="1049;">0</TD>
+			<TD ALIGN=RIGHT SDVAL="1" SDNUM="1049;">1</TD>
+			<TD ALIGN=RIGHT SDVAL="1" SDNUM="1049;">1</TD>
+			<TD ALIGN=RIGHT SDVAL="0" SDNUM="1049;">0</TD>
+		</TR>
+	</TBODY>
+</TABLE>
+</BODY>
+
+</HTML>
+
+
+</details>
 
