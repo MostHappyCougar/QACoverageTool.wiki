@@ -357,12 +357,12 @@ parameters-traceability:
       - Transitions
       - States
 ```
-## Required table structure
+### Required table structure
 There is no specific table structure required. Only one restriction is absence of merged cells
 
 <details><summary>Example</summary>
 
-### INPUT Table
+#### INPUT Table
 
 <HTML>
 <HEAD>
@@ -427,7 +427,7 @@ There is no specific table structure required. Only one restriction is absence o
 
 </HTML>
 
-### OUTPUT Table
+#### OUTPUT Table
 
 <HTML>
 <HEAD>
