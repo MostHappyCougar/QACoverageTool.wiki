@@ -335,7 +335,7 @@ can be considered based on.
 
 # Parameters Traceability mod
 ## Purposes
-This mod is applicable to check whether all required values combinations are covered or not. This approach may be applicable to check coverage of tests that follow *pairwise* or *n-wise* coverage criterias. The number of times a particular combination occurs will be reflected as number in cell across two or more values that presents in columns and index of result table. So the number `1` stamped in cell across values `index: IValue_1`, `column: CValue_2` of result table means that combination `IValue_1` + `CValue_2` appears only once in input table
+This mod is applicable to check whether all required values combinations are covered or not. This approach may be applicable to check coverage of tests that follow *pairwise* or *n-wise* coverage criterias. The number of times a particular combination occurs will be reflected as number in cell across two or more values that present in columns and index of result table. So the number `1` stamped in cell across values `index: IValue_1`, `column: CValue_2` of result table means that combination `IValue_1` + `CValue_2` appears only once in input table
 ## Usage
 ### Configuration
 There is an example of `traceability-matrix` mod config section:
